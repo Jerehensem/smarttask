@@ -1,0 +1,64 @@
+
+# Flutter cache
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.kotlin/
+**/.flutter-plugins-dependencies
+**/local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Credentials
+.env
+.env.*
+!.env.example
+backend_api/config.php
+**/key.properties
+*.jks
+*.keystore
+
+# Build artifacts
+*.apk
+*.aab
+*.zip
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Flutter cache
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.kotlin/
+**/.flutter-plugins-dependencies
+**/local.properties
+**/ephemeral/
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/config.php
+**/key.properties
+*.jks
+*.keystore
+*.pem
+
+# Build artifacts
+*.apk
+*.aab
+*.zip
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
